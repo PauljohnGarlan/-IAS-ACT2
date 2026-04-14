@@ -25,10 +25,10 @@ db.query('SELECT * FROM users WHERE username = ?', [username], ...);
 Use this conceptual checklist to track your progress. The locations of these flaws are hidden across the application's endpoints (`server.js`) and its frontend files.
 
 ### Injection & Input Flaws
-- [ ] **SQL Injection 1**: A login bypass allowing access to admin data.
-- [ ] **SQL Injection 2**: A data exfiltration flaw leaking all courses using wildcards.
-- [ ] **Command Injection**: An administrative diagnostic tool passing user input directly into a system shell.
-- [ ] **Path Traversal (LFI)**: A file download feature allowing directory escape (e.g. `../../`).
+- [/] **SQL Injection 1**: A login bypass allowing access to admin data.
+- [/] **SQL Injection 2**: A data exfiltration flaw leaking all courses using wildcards.
+- [/] **Command Injection**: An administrative diagnostic tool passing user input directly into a system shell.
+- [/] **Path Traversal (LFI)**: A file download feature allowing directory escape (e.g. `../../`).
 
 ### Cross-Site Scripting (XSS)
 - [ ] **Stored XSS**: A discussion board that permanently saves malicious JavaScript payloads in the database.
